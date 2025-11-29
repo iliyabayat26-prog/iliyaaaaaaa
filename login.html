@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ورود</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font/dist/font-face.css">
+<link rel="stylesheet" href="../fonts/Vazirmatn-font-face.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  * {margin:0;
+    padding:0;box-sizing:border-box;
+    font-family:'Vazirmatn';}
+  body {direction:rtl;
+    background:url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;display:flex;justify-content:center;align-items:center;height:100vh;padding:20px;}
+  .container {background: rgba(250, 242, 242, 0.262);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);padding:30px;border-radius:20px;box-shadow:0 8px 32px rgba(0,0,0,0.3);width:350px;color:#fff;text-align:center;}
+  h2 {margin-bottom: 20px;
+    font-weight:700;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.987);}
+  input {width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    margin-bottom:10px;
+    background:rgba(243, 233, 233, 0.659);
+    color:#f6f2f2;backdrop-filter: blur(10px);}
+  input::placeholder {color:#f6f2f2;}
+  button {width:100%;padding:12px;
+    border:none;border-radius:12px;
+    background:rgba(3, 122, 249, 0.8);
+    color:#fff;font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;}
+  button:hover {background:rgb(6, 75, 149);}
+  a {color:#fff;
+    text-decoration:none;
+    font-size:0.9rem;}
+  a:hover {text-decoration:underline;}
+  .register-link {text-align:center;
+    margin-top:15px;
+    font-size:.95rem;}
+  .error {color:#ff8080;
+  font-size:0.85rem;
+  margin-bottom:5px;
+  display:none;}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>ورود به حساب</h2>
+
+  <div class="error" id="errorMsg">لطفاً ایمیل و رمز عبور را وارد کنید.</div>
+
+  <input type="text" id="email" placeholder="ایمیل یا نام کاربری">
+  <input type="password" id="password" placeholder="رمز عبور">
+
+  <button onclick="loginUser()">ورود</button>
+
+  <p class="register-link">حساب ندارید؟ <a href="register.html">ثبت نام</a></p>
+</div>
+
+
+<script>
+function loginUser(){
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value;
+  const errorMsg = document.getElementById('errorMsg');
+
+  if(!email || !password){
+    errorMsg.style.display = 'block';
+  } else {
+    errorMsg.style.display = 'none';
+     
+    window.location.href = 'dashboard.html';
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+ <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v5.0.1/dist/font-face.css">
+<link rel="stylesheet" href="../fonts/Vazirmatn-font-face.css" />
+<a href="./dashboard.html"></a>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif;
+    direction: rtl;
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;
+    position: relative;
+    color: #e6eef8;
+    padding: 40px 20px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(to bottom, rgba(10, 10, 10, 0.35), rgba(0,0,0,0.85));
+    z-index: -1;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+
+.project-card {
+    background: rgba(249, 247, 247, 0.06);
+    backdrop-filter: blur(15px);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(250, 249, 249, 0.4);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 10px 40px rgba(6, 6, 6, 0.5);
+}
+
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 20px;
+    color: #edeaea;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+
+.vote-box { margin-top: 12px;
+     display: flex;
+    flex-direction: column;
+     gap: 8px; }
+.vote-box input[type="text"] { padding: 8px;
+     border-radius: 8px; 
+    border: 1px solid rgba(248, 244, 244, 0.24);
+     background: rgba(255,255,255,0.03); color: white; }
+.vote-box button { background: #7e38f6;
+     color: white;
+     border: none; border-radius: 8px;
+     padding: 6px 12px; 
+    cursor: pointer; transition: 0.2s; }
+.vote-box button:hover { background: #a78bfa; }
+.comments { margin-top: 8px;
+     font-size: 13px;
+     color: #cfcfcf;
+     max-height: 120px;
+     overflow-y: auto; }
+
+.back-btn { display: flex;
+    justify-content: center;
+     margin-top: 30px; }
+.back-btn a { background: #7c3aed;
+ padding: 10px 18px; color: rgba(241, 233, 233, 0.922);
+ text-decoration: none;
+ border-radius: 10px; }
+</style>
+</head>
+<body>
+<h1>محصولات ما</h1>
+<div class="container">
+
+  <div class="project-card">
+    <h3>طراحی سایت شرکتی</h3>
+    <p>طراحی حرفه‌ای وبسایت برای شرکت‌ها با ظاهری مدرن و کاربرپسند</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,200,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>طراحی سایت فروشگاهی</h3>
+    <p>راه‌اندازی فروشگاه آنلاین با امکانات پیشرفته و پرداخت امن.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 850,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>سئو و بهینه‌سازی</h3>
+    <p>بهبود رتبه سایت شما در گوگل و افزایش بازدید واقعی.</p>
+    
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+  <div class="project-card">
+    <h3>طراحی لوگو</h3>
+    <p>لوگوهای خلاقانه و منحصر به فرد برای برند شما.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>توسعه اپلیکیشن موبایل</h3>
+    <p>پلیکیشن‌های حرفه‌ای برای اندروید و iOS.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>طراحی رابط کاربری (UI)</h3>
+    <p>رابط کاربری زیبا و کاربردی برای تجربه بهتر کاربر.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>طراحی تجربه کاربری (UX)</h3>
+    <p>بهینه‌سازی مسیر کاربر برای افزایش رضایت و تبدیل.
+
+</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+  <div class="project-card">
+    <h3>برندسازی دیجیتال</h3>
+    <p>استراتژی کامل برای رشد و دیده شدن برند شما در فضای آنلاین.</p>
+    <p استراتژی کامل برای رشد و دیده شدن برند شما در فضای آنلاین.style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>بازاریابی شبکه‌های اجتماعی</h3>
+    <p>مدیریت و تبلیغات حرفه‌ای در شبکه‌های اجتماعی مختلف.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+  <div class="project-card">
+    <h3>تولید محتوا</h3>
+    <p>محتوای حرفه‌ای متنی، تصویری و ویدیویی برای سایت و شبکه‌ها.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 980,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>هاستینگ و دامنه</h3>
+    <p>ارائه سرویس‌های میزبانی مطمئن و ثبت دامنه حرفه‌ای.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,250,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>پشتیبانی سایت</h3>
+    <p>نگهداری و رفع مشکلات سایت به صورت 24/7.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,700,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>امنیت سایت</h3>
+    <p>محافظت از سایت شما در برابر هک و تهدیدات آنلاین.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,300,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>تجزیه و تحلیل داده‌ها</h3>
+    <p>ارائه گزارش‌های دقیق برای تصمیم‌گیری بهتر کسب‌وکار.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 860,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>مشاوره دیجیتال</h3>
+    <p>راهنمایی برای انتخاب بهترین استراتژی دیجیتال برای کسب‌وکارتان.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,950,000 تومان</p>
+  </div>
+
+  <div class="project-card">
+    <h3>بازاریابی ایمیلی</h3>
+    <p>ارسال کمپین‌های حرفه‌ای برای ارتباط نزدیک با مشتریان.</p>
+    <p style="color:#00d8ff;font-weight:bold;">قیمت: 1,600,000 تومان</p>
+  </div>
+
+</div>
+
+<div class="back-btn">
+  <a href="./dashboard.html">بازگشت </a>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ثبت نام</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font/dist/font-face.css">
+<link rel="stylesheet" href="../fonts/Vazirmatn-font-face.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  
+  * {margin:0;padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn';}
+  body {direction:rtl
+    ;background:url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;display:flex;justify-content:center;align-items:center;height:100vh;padding:20px;}
+  .container {background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);padding:30px;border-radius:20px;box-shadow:0 8px 32px rgba(0,0,0,0.3);width:350px;color:#fff;text-align:center;}
+  h2 {margin-bottom: 20px;
+    font-weight:700;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);}
+  label {display:block;
+    text-align:right;margin:10px 0 5px;}
+  input {width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    margin-bottom:10px;background:rgba(255,255,255,0.2);color:#fff;backdrop-filter: blur(10px);}
+  input::placeholder {color:#eee;}
+  button {width:100%;
+    padding:12px;
+    border:none;border-radius:12px;
+    background:rgba(0,123,255,0.8);color:#fff;font-size:1rem;cursor:pointer;transition:0.3s;}
+  button:hover {background:rgba(0,123,255,1);}
+  a {color:#fff;
+    text-decoration:none;
+    font-size:0.9rem;}
+  a:hover {text-decoration:underline;}
+  .error {color:#ff8080;
+    font-size:0.85rem;
+    margin-bottom:5px;}
+  .login-link {text-align:center;
+  margin-top:15px;
+  font-size:.95rem;}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>ایجاد حساب جدید</h2>
+
+  <div class="error" id="errorMsg" style="display:none;">لطفاً همه فیلدها را پر کنید و رمزها یکسان باشند.</div>
+
+  <input type="text" id="fullname" placeholder="نام کامل">
+  <input type="email" id="email" placeholder="ایمیل">
+  <input type="password" id="password" placeholder="رمز عبور">
+  <input type="password" id="confirmPassword" placeholder="تکرار رمز عبور">
+
+  <button onclick="registerUser()">ثبت نام</button>
+
+  <p class="login-link">حساب دارید؟ <a href="login.html">ورود</a></p>
+</div>
+
+<script>
+function registerUser(){
+  const fullname = document.getElementById('fullname').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value;
+  const confirmPassword = document.getElementById('confirmPassword').value;
+  const errorMsg = document.getElementById('errorMsg');
+
+  if(!fullname || !email || !password || !confirmPassword || password !== confirmPassword){
+    errorMsg.style.display = 'block';
+  } else {
+    errorMsg.style.display = 'none';
+     
+    window.location.href = 'dashboard.html';
+  }
+}
+</script>
+
+</body>
+</html>

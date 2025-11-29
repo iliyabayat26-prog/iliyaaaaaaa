@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>درباره ما</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="../fonts/Vazirmatn-font-face.css" />
+<style>
+body {
+  margin: 0;
+  font-family: "Vazirmatn", sans-serif;
+  direction: rtl;
+}
+
+
+.about-hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1600&q=80'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+  z-index: 1;
+}
+
+
+.glass-box {
+  position: relative;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 40px 50px;
+  max-width: 700px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  text-align: right;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  animation: fadeIn 1s ease-out;
+  z-index: 2;
+}
+
+.glass-box h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.glass-box p {
+  font-size: 20px;
+  line-height: 1.9;
+  opacity: 0.9;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.back-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.back-btn a {
+  background: #7c3aed;
+  padding: 10px 18px;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="about-hero">
+  <div class="glass-box">
+    <h1>درباره هولدینگ ما</h1>
+    <p>
+      هولدینگ ما مجموعه‌ای یکپارچه از شرکت‌های فناوری، توسعه نرم‌افزار، طراحی وب و راهکارهای نوآورانه است.
+      ما تلاش می‌کنیم با استفاده از تیمی متخصص، پروژه‌هایی مدرن و آینده‌محور ارائه دهیم.
+    </p>
+    <div class="back-btn">
+      <a href="./untitled-1.html">بازگشت به صفحه اصلی</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+<script>
+window.onload = () => {
+    document.querySelectorAll(".project-card").forEach(card => {
+        const project = card.getAttribute("data-project");
+        const stored = JSON.parse(localStorage.getItem("project_" + project)) || [];
+        const commentsDiv = card.querySelector(".comments");
+        stored.forEach(c => {
+            const p = document.createElement("p");
+            p.textContent = c;
+            commentsDiv.appendChild(p);
+        });
+
+        const btn = card.querySelector("button");
+        const input = card.querySelector("input");
+        btn.addEventListener("click", () => {
+            const text = input.value.trim();
+            if(!text) return;
+            const stored = JSON.parse(localStorage.getItem("project_" + project)) || [];
+            stored.push(text);
+            localStorage.setItem("project_" + project, JSON.stringify(stored));
+            const p = document.createElement("p");
+            p.textContent = text;
+            commentsDiv.appendChild(p);
+            input.value = "";
+        });
+    });
+};

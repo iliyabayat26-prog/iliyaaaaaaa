@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>پروژه‌ها</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Vazirmatn", sans-serif;
+    direction: rtl;
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat fixed;
+    position: relative;
+    color: #e6eef8;
+    padding: 40px 20px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.85));
+    z-index: -1;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+
+.project-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(15px);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 20px;
+    color: #fff;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+
+.vote-box { margin-top: 12px;
+     display: flex;
+    flex-direction: column;
+     gap: 8px; }
+.vote-box input[type="text"] { padding: 8px;
+     border-radius: 8px; 
+    border: 1px solid rgba(255,255,255,0.2);
+     background: rgba(255,255,255,0.03); color: white; }
+.vote-box button { background: #7c3aed;
+     color: white;
+     border: none; border-radius: 8px;
+     padding: 6px 12px; 
+    cursor: pointer; transition: 0.2s; }
+.vote-box button:hover { background: #a78bfa; }
+.comments { margin-top: 8px;
+     font-size: 13px;
+     color: #cfcfcf;
+     max-height: 120px;
+     overflow-y: auto; }
+
+.back-btn { display: flex;
+    justify-content: center;
+     margin-top: 30px; }
+.back-btn a { background: #7c3aed;
+ padding: 10px 18px; color: white;
+ text-decoration: none;
+ border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<h1>پروژه‌ها</h1>
+
+
+
+
+<div class="container" id="projectsContainer">
+
+    <div class="project-card" data-project="project1">
+        
+        <h3>فروشگاه آنلاین</h3>
+        <p>فروشگاه آنلاین
+
+فروشگاه آنلاین، راهی هوشمندانه برای فروش محصولات و خدمات شماست. 🛒
+با داشتن فروشگاه آنلاین، مشتریان می‌توانند هر زمان و از هر مکانی محصولات شما را ببینند و سفارش دهند. این امکان باعث افزایش فروش و دسترسی به مشتریان جدید می‌شود.
+
+مزایای کلیدی فروشگاه آنلاین:
+
+خرید 24/7: مشتریان بدون محدودیت زمان، سفارش خود را ثبت می‌کنند.
+
+دسترسی جهانی: محصولات شما محدود به یک شهر یا کشور نیست و می‌تواند مشتریان سراسر دنیا را جذب کند.
+
+مدیریت آسان: اضافه کردن، ویرایش و کنترل موجودی محصولات با چند کلیک ساده.
+
+فروش هوشمند و بازاریابی آنلاین: استفاده از تخفیف‌ها، پیشنهادهای ویژه و تبلیغات برای افزایش فروش و جذب مشتری.
+
+تجربه خرید امن و راحت: مشتریان با اعتماد کامل و سرعت بالا خرید خود را انجام می‌دهند.
+
+فروشگاه آنلاین، پلی بین شما و مشتریانتان است و تجربه‌ای سریع، امن و راحت در خرید را برای آن‌ها فراهم می‌کند و کسب‌وکار شما را به سطح حرفه‌ای دیجیتال می‌رساند.</p>
+        <div class="vote-box">
+           
+        </div>
+        <div class="comments"></div>
+    </div>
+
+
+
+
+    <div class="project-card" data-project="project2">
+        
+        <h3>سایت شرکتی</h3>
+        <p>سایت شرکتی
+
+سایت شرکتی، نماینده رسمی کسب‌وکار شما در دنیای دیجیتال است. 🌐
+با داشتن سایت شرکتی، شرکت شما می‌تواند به راحتی خدمات، محصولات و توانمندی‌های خود را به مشتریان و مخاطبان نمایش دهد و برند خود را حرفه‌ای معرفی کند.
+
+مزایای سایت شرکتی:
+
+دسترسی 24/7: مشتریان و مخاطبان شما در هر زمان می‌توانند با شرکت شما آشنا شوند و اطلاعات مورد نیاز را دریافت کنند.
+
+افزایش اعتبار و اعتماد: یک سایت حرفه‌ای باعث افزایش اعتبار برند و اعتماد مشتریان می‌شود.
+
+معرفی خدمات و محصولات: ارائه اطلاعات کامل، تصاویر و مشخصات خدمات و محصولات به صورت جذاب و قابل دسترس.
+
+ارتباط مستقیم با مشتریان: فرم‌های تماس، پشتیبانی آنلاین و راه‌های ارتباطی سریع باعث تعامل بهتر با مشتری می‌شود.
+
+بازاریابی و برندینگ دیجیتال: با استفاده از سایت شرکتی، می‌توانید محتوای تخصصی، اخبار، پروژه‌ها و دستاوردهای شرکت را منتشر کرده و برند خود را تقویت کنید.
+
+تحلیل و گزارش‌گیری: بررسی عملکرد بازدیدکنندگان، صفحات پربازدید و رفتار کاربران برای بهبود تجربه کاربری و رشد کسب‌وکار.
+
+سایت شرکتی، ویترین دیجیتال شرکت شماست که به مخاطبان امکان می‌دهد شما را بهتر بشناسند، اعتماد کنند و با خدماتتان ارتباط برقرار کنند. داشتن یک سایت شرکتی حرفه‌ای، قدمی مهم برای حضور قدرتمند در دنیای آنلاین است.</p>
+        <div class="vote-box">
+            
+        </div>
+        <div class="comments"></div>
+    </div>
+
+
+
+
+    <div class="project-card" data-project="project3">
+        
+        <h3>پنل مدیریت</h3>
+        <p>پنل کاربری
+
+پنل کاربری، مرکز مدیریت و دسترسی شخصی کاربران شماست. 🔑
+با پنل کاربری، هر مشتری می‌تواند به راحتی حساب خود را مدیریت کرده، سفارشات را پیگیری کند و اطلاعات شخصی خود را به‌روز رسانی نماید. این بخش تجربه کاربری را ساده، سریع و حرفه‌ای می‌کند.
+
+مزایای پنل کاربری:
+
+مدیریت حساب شخصی: مشاهده و ویرایش اطلاعات کاربری، تغییر رمز عبور و مدیریت تنظیمات حساب.
+
+پیگیری سفارشات: کاربران می‌توانند وضعیت سفارش‌های خود را لحظه‌ای مشاهده کرده و از روند تحویل مطلع شوند.
+
+دسترسی به سوابق خرید: مشاهده تاریخچه خریدها و دانلود فاکتورها برای سهولت در مراجعات بعدی.
+
+امکانات اختصاصی کاربران: دریافت پیام‌ها، اعلان‌ها، تخفیف‌ها و پیشنهادهای ویژه.
+
+امنیت بالا: حفاظت از اطلاعات شخصی کاربران با سیستم‌های رمزنگاری و ورود امن.
+
+تجربه کاربری آسان و روان: رابط کاربری ساده و طراحی جذاب باعث افزایش رضایت مشتریان و تعامل بهتر با سایت می‌شود.
+
+پنل کاربری، ارتباط مستقیم و مطمئن بین کاربران و کسب‌وکار شما را فراهم می‌کند و تجربه خرید یا استفاده از خدمات را برای مشتریان حرفه‌ای و راحت می‌کند.</p>
+        <div class="vote-box">
+            
+        </div>
+        <div class="comments"></div>
+    </div>
+
+
+
+<div class="project-card" data-project="project3">
+        
+        <h3>سایت شخصی</h3>
+        <p>سایت شخصی
+
+سایت شخصی، ویترین آنلاین شماست که هویت، توانایی‌ها و آثار شما را به دنیا معرفی می‌کند. 🌟
+با داشتن سایت شخصی، می‌توانید خودتان، مهارت‌ها و نمونه‌کارهایتان را به شکلی حرفه‌ای و جذاب به مخاطبان نشان دهید و حضور آنلاین قدرتمندی داشته باشید.
+
+مزایای سایت شخصی:
+
+معرفی حرفه‌ای و خلاقانه: نمایش رزومه، مهارت‌ها، دستاوردها و نمونه‌کارها به صورت مرتب و جذاب.
+
+دسترسی سریع و 24/7: بازدیدکنندگان می‌توانند در هر زمان با شما آشنا شوند و با شما ارتباط برقرار کنند.
+
+ارتباط آسان با مخاطبان: فرم‌های تماس، شبکه‌های اجتماعی و ایمیل برای تعامل مستقیم با بازدیدکنندگان.
+
+سئو و دیده شدن در گوگل: سایت شخصی به شما کمک می‌کند در موتورهای جستجو بهتر دیده شوید و فرصت‌های حرفه‌ای بیشتری کسب کنید.
+
+مدیریت ساده محتوا: اضافه کردن پروژه‌ها، مقالات یا بلاگ‌ها به راحتی و بدون نیاز به دانش فنی.
+
+تقویت برند شخصی: ایجاد هویت آنلاین منسجم و حرفه‌ای که شما را از دیگران متمایز می‌کند.
+
+سایت شخصی، ویترین حرفه‌ای شما در دنیای دیجیتال است و به شما امکان می‌دهد توانمندی‌هایتان را به بهترین شکل به نمایش بگذارید و فرصت‌های حرفه‌ای جدید بسازید.</p>
+        <div class="vote-box">
+           
+        </div>
+        <div class="comments"></div>
+    </div>
+
+
+</div>
+
+<div class="back-btn">
+    <a href="./Untitled-1.html">بازگشت به صفحه اصلی</a>
+</div>
+
+<script>
+window.onload = () => {
+    document.querySelectorAll(".project-card").forEach(card => {
+        const project = card.getAttribute("data-project");
+        const stored = JSON.parse(localStorage.getItem("project_" + project)) || [];
+        const commentsDiv = card.querySelector(".comments");
+        stored.forEach(c => {
+            const p = document.createElement("p");
+            p.textContent = c;
+            commentsDiv.appendChild(p);
+        });
+
+        const btn = card.querySelector("button");
+        const input = card.querySelector("input");
+        btn.addEventListener("click", () => {
+            const text = input.value.trim();
+            if(!text) return;
+            const stored = JSON.parse(localStorage.getItem("project_" + project)) || [];
+            stored.push(text);
+            localStorage.setItem("project_" + project, JSON.stringify(stored));
+            const p = document.createElement("p");
+            p.textContent = text;
+            commentsDiv.appendChild(p);
+            input.value = "";
+        });
+    });
+};
+
